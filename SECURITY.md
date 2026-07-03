@@ -1,4 +1,37 @@
-# Security
+<div align="center">
+  <img alt="DsSync Hub" src="./client/public/logo_icon.svg" width="80" height="80">
+  <h1>Security Policy</h1>
+  <p><strong>Vulnerability reporting guidelines and architectural defense-in-depth protocols.</strong></p>
+</div>
+
+---
+
+## Supported Versions
+
+Security updates are actively provided for the following versions of DsSync Hub:
+
+| Version | Supported          |
+| ------- | ------------------ |
+| >= 1.0.x| :white_check_mark: |
+| < 1.0.0 | :x:                |
+
+---
+
+## Reporting a Vulnerability
+
+We take the security of DsSync Hub and our users seriously. If you discover a security vulnerability, we ask that you report it privately rather than opening a public issue.
+
+1. **Email the Maintainer**: Please send an email directly to `chauhandigvijay669@gmail.com` detailing the vulnerability.
+2. **Details Required**: Include steps to reproduce the issue, a brief description of the potential impact, and your environment setup.
+3. **SLA (Response Time)**: You can expect an initial acknowledgment within **48 hours**, and a status update on a fix within **72 hours**.
+
+Please allow the core team time to patch and release a fix before publicly disclosing the vulnerability.
+
+---
+
+## Security Architecture
+
+The following sections detail the defense-in-depth implementation across the DsSync Hub infrastructure.
 
 > Defense-in-depth security architecture for DsSync Hub — covering authentication, authorization, data protection, rate limiting, and production hardening.
 
@@ -78,7 +111,7 @@ const payload = ticket.getPayload()  // { email, name, sub, picture }
 ### Email Verification
 
 ```
-1. User registers → emailVerificationToken = crypto.randomBytes(32).toString('hex')
+1. User registers → emailVerificationToken = crypt*randomBytes(32).toString('hex')
 2. Email sent with verification link: /verify-email/{token}
 3. User clicks link → server validates token + expiry (24h)
 4. User.emailVerified = true
@@ -348,7 +381,7 @@ const hash = await bcrypt.hash(password, 12)  // 12 rounds
 ### Password Reset Flow
 
 ```
-1. User requests reset → generate crypto.randomBytes(32).toString('hex')
+1. User requests reset → generate crypt*randomBytes(32).toString('hex')
 2. Store SHA-256(token) in passwordResetTokenHash
 3. Set passwordResetExpiresAt = Date.now() + 60 * 60 * 1000 (1 hour)
 4. Email reset link with plaintext token
@@ -368,7 +401,7 @@ const hash = await bcrypt.hash(password, 12)  // 12 rounds
 ### Invite Tokens
 
 ```javascript
-const generateInviteToken = () => crypto.randomBytes(16).toString('hex')
+const generateInviteToken = () => crypt*randomBytes(16).toString('hex')
 ```
 
 - 32-character hex string (128 bits of entropy)
@@ -379,7 +412,7 @@ const generateInviteToken = () => crypto.randomBytes(16).toString('hex')
 ### Password Reset Tokens
 
 ```javascript
-const resetToken = crypto.randomBytes(32).toString('hex')
+const resetToken = crypt*randomBytes(32).toString('hex')
 ```
 
 - 64-character hex string (256 bits of entropy)
@@ -442,7 +475,7 @@ To access these fields, queries must explicitly use `.select('+passwordHash')`.
    - Plan-based storage quota check
 4. storageService.storeFile:
    - Sanitize filename (remove special chars, truncate to 80 chars)
-   - Generate random token (crypto.randomBytes(10).toString('hex'))
+   - Generate random token (crypt*randomBytes(10).toString('hex'))
    - Write to disk or upload to Cloudinary
 5. FileAsset.create:
    - Store metadata only (not file contents) in MongoDB
@@ -483,7 +516,7 @@ if (!membership) return res.status(403)
 const errorHandler = (err, _req, res, _next) => {
   const statusCode = err.statusCode || 500
   const message = process.env.NODE_ENV === 'production' && statusCode === 500
-    ? 'Internal server error'
+    - 'Internal server error'
     : err.message
 
   if (process.env.NODE_ENV !== 'production') {
@@ -549,3 +582,9 @@ const errorHandler = (err, _req, res, _next) => {
 - [ ] Rotate JWT secret periodically
 - [ ] Rotate email app password periodically
 - [ ] Audit active sessions
+
+---
+
+<div align="center">
+  <a href="docs/testing.md">← Previous: Testing</a> | <a href="./README.md">🏠 Home</a> | <a href="docs/challenges.md">Next: Challenges →</a>
+</div>
