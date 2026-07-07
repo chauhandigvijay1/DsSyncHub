@@ -12,9 +12,9 @@ We want to ensure you have the best possible experience deploying and using DsSy
 
 | Need | Channel | Description |
 | :--- | :--- | :--- |
-| **Bug Reports** | [GitHub Issues](https://github.com/chauhandigvijay1/web-dev-journey/issues) | For reproducible errors in the codebase or UI. |
-| **Feature Requests** | [GitHub Discussions](https://github.com/chauhandigvijay1/web-dev-journey/discussions) | For suggesting new ideas or roadmap additions. |
-| **General Q&A** | [GitHub Discussions](https://github.com/chauhandigvijay1/web-dev-journey/discussions) | For setup help, architecture questions, or showing off what you built. |
+| **Bug Reports** | [GitHub Issues](https://github.com/chauhandigvijay1/DsSyncHub/issues) | For reproducible errors in the codebase or UI. |
+| **Feature Requests** | [GitHub Discussions](https://github.com/chauhandigvijay1/DsSyncHub/discussions) | For suggesting new ideas or roadmap additions. |
+| **General Q&A** | [GitHub Discussions](https://github.com/chauhandigvijay1/DsSyncHub/discussions) | For setup help, architecture questions, or showing off what you built. |
 | **Security Reports** | Email | Privately report vulnerabilities to `chauhandigvijay669@gmail.com`. |
 
 ---
@@ -37,7 +37,7 @@ DsSync Hub is provided as an open-source project. To keep our maintainers focuse
 
 ## 🐛 Bug Reporting Protocol
 
-If you encounter a bug, please ensure you check the existing [Issues](https://github.com/chauhandigvijay1/web-dev-journey/issues) to avoid duplicates. 
+If you encounter a bug, please ensure you check the existing [Issues](https://github.com/chauhandigvijay1/DsSyncHub/issues) to avoid duplicates. 
 
 When opening a new bug report, you **must** include:
 1. **Environment Details**: Your OS, Node.js version, and Browser.

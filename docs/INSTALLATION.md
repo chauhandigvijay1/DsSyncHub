@@ -29,7 +29,7 @@ npm -v
 Begin by cloning the source code to your local machine and navigating into the directory:
 
 ```bash
-git clone https://github.com/chauhandigvijay1/web-dev-journey.git
+git clone https://github.com/chauhandigvijay1/DsSyncHub.git
 cd DsSyncHub
 ```
 

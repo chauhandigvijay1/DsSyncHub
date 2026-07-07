@@ -29,7 +29,7 @@ The Core Team is responsible for reviewing pull requests, steering the architect
 DsSync Hub is built on the philosophy of open-source collaboration. We are deeply grateful to every developer who has submitted a pull request, opened an issue, or improved our documentation.
 
 An automated, up-to-date list of all community contributors can be found directly on our repository:
-👉 **[View all DsSync Hub Contributors on GitHub](https://github.com/chauhandigvijay1/web-dev-journey/graphs/contributors)**
+👉 **[View all DsSync Hub Contributors on GitHub](https://github.com/chauhandigvijay1/DsSyncHub/graphs/contributors)**
 
 *Want to see your name here? Check out our [Contributing Guide](CONTRIBUTING.md) to get started!*
 

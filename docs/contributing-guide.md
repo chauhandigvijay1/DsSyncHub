@@ -28,7 +28,7 @@ We categorize contributions to help you find tasks suited to your bandwidth:
 1. **Fork** the repository on GitHub.
 2. **Clone** your fork locally:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/web-dev-journey.git
+   git clone https://github.com/YOUR_USERNAME/DsSyncHub.git
    cd DsSyncHub
    ```
 3. **Install Dependencies**:

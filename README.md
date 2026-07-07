@@ -7,7 +7,7 @@
   <p>
     <a href="https://dssync-hub-client.vercel.app" target="_blank">Live Demo</a> —
     <a href="docs/index.md">Documentation</a> —
-    <a href="https://github.com/chauhandigvijay1/web-dev-journey/tree/main/Real-world-projects/DsSyncHub">GitHub Repo</a>
+    <a href="https://github.com/chauhandigvijay1/DsSyncHub">GitHub Repo</a>
   </p>
 
   <p>

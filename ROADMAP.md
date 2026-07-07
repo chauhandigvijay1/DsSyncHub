@@ -70,7 +70,7 @@ These represent the ultimate strategic goals for the platform, requiring signifi
 
 DsSync Hub is built openly and driven by its users. You directly influence what moves from **Next** to **Now**.
 
-- **Request a Feature**: Have an idea? [Open a Feature Request](https://github.com/chauhandigvijay1/web-dev-journey/issues) in our repository.
+- **Request a Feature**: Have an idea? [Open a Feature Request](https://github.com/chauhandigvijay1/DsSyncHub/issues) in our repository.
 - **Vote on Priorities**: Use the 👍 reaction on existing GitHub Issues. We sort our backlog strictly by community upvotes.
 - **Contribute**: Want to build it yourself? Check out our [Contributing Guide](docs/contributing-guide.md) to get started on an open issue.
 
